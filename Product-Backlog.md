@@ -134,3 +134,27 @@
 | Description | As the owner I would like to be able to either accept (or decline) a request. If multiple requests, the app should auto-decline all requests that weren't accepted |
 | Story Points | 13 |
 | Risk | Medium |
+
+| Field | Description |
+| --- | --- |
+| Story ID | US 05.02.01 |
+| Summary | Borrower notified when requesting books |
+| Description | As the borrower, I would like to be notified if a book I requested was accepted or not |
+| Story Points | 13 |
+| Risk | High |
+
+| Field | Description |
+| --- | --- |
+| Story ID | US 05.03.01 |
+| Summary | Borrower views accepted requests |
+| Description | As the borrower I would like to view a list of the books that have been accepted (and ready for a pickup)|
+| Story Points | 8 |
+| Risk | Medium |
+
+| Field | Description |
+| --- | --- |
+| Story ID | US 06.01.01 |
+| Summary |  |
+| Description |  |
+| Story Points |  |
+| Risk |  |
