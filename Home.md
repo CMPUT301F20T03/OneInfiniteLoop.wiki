@@ -10,3 +10,4 @@ Welcome to the OneInfiniteLoop wiki!
 * [Harshit Venket Subramanian](https://github.com/Haren-Venket)
 
 ## Project Part 2 Deliverables
+* [Object Oriented Analysis](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Object-Oriented-Analysis)
