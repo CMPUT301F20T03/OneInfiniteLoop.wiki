@@ -2,8 +2,6 @@ Welcome to the OneInfiniteLoop wiki!
 
 ## Team members
 
-***
-
 * [Alireza Azimi](https://github.com/DJMaest)
 * [Archit Siby](https://github.com/Archit-13)
 * [Michael Elgie](https://github.com/mbelgie)
