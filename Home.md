@@ -10,5 +10,6 @@ Welcome to the OneInfiniteLoop wiki!
 * [Harshit Venket Subramanian](https://github.com/Haren-Venket)
 
 ## Project Part 2 Deliverables
+* [Product Backlog](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T03/OneInfiniteLoop/blob/master/BooksiesStoryboard.png)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Object-Oriented-Analysis)
