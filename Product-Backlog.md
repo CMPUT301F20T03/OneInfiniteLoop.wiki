@@ -58,6 +58,7 @@
 | Story Points | 1 |
 | Risk | Low |
 
+
 ### **User profile**
 
 | Field | Description |
@@ -84,6 +85,7 @@
 | Story Points | 3 |
 | Risk | Low |
 
+
 ### **Searching**
 
 | Field | Description |
@@ -101,6 +103,7 @@
 | Description | As the borrower, I want to search for books that are still available |
 | Story Points | 2 |
 | Risk | Low |
+
 
 ### **Requesting**
 
@@ -136,6 +139,7 @@
 | Story Points | 8 |
 | Risk | Medium |
 
+
 **Accepting**
 
 | Field | Description |
@@ -161,6 +165,7 @@
 | Description | As the borrower I would like to view a list of the books that have been accepted (and ready for a pickup)|
 | Story Points | 8 |
 | Risk | Medium |
+
 
 ### **Borrowing**
 
@@ -188,6 +193,7 @@
 | Story Points | 8 |
 | Risk | Medium |
 
+
 ### **Returning**
 
 | Field | Description |
@@ -205,6 +211,7 @@
 | Description | As the owner I would like to accept receipt of returned book and confirm its status as available for others to borrow by scanning the book ISBN code |
 | Story Points | 13 |
 | Risk | High |
+
 
 ### **Photographs**
 
@@ -231,6 +238,7 @@
 | Description | As the owner I would like to view any attached photograph for a book to make sure everything seems right and as the borrower I would like to view photographs to check if the book I want to borrow is appealing and is what I want |
 | Story Points | 5 |
 | Risk | Low |
+
 
 ### **Location**
 
