@@ -22,3 +22,8 @@
 ##  Meeting Notes:
 - Worked online through discord, video conferencing to discuss UML with Michael, Ali and Archit.
 - Completed work through draw.io
+
+# Thursday, October 15
+##  Meeting with TA:
+- Discussed about how to assign tasks to teammates
+- Discussed about adding Projects section in Wiki and adding Product Backlog to it
