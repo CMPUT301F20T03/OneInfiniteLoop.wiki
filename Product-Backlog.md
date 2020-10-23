@@ -155,7 +155,7 @@
 | Story ID | US 05.02.01 |
 | Summary | Borrower notified when requesting books |
 | Description | As the borrower, I would like to be notified if a book I requested was accepted or not |
-| Story Points | 13 |
+| Story Points | 8 |
 | Risk | High |
 
 | Field | Description |
