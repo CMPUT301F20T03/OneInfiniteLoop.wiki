@@ -66,7 +66,7 @@
 | Story ID | US 02.01.01 |
 | Summary | Create user profile |
 | Description | As an owner / borrower I need to create an account so that I can lend / borrow books |
-| Story Points | 5 |
+| Story Points | 3 |
 | Risk | Low |
 
 | Field | Description |
