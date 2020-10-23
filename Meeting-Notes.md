@@ -27,3 +27,9 @@
 ##  Meeting with TA:
 - Discussed about how to assign tasks to teammates
 - Discussed about adding Projects section in Wiki and adding Product Backlog to it
+
+# Thursday, October 22
+- Delayed by midterms from this past week
+- Edited the Product Backlog to ensure that the story points made sense
+- Discussed Product Backlog and went over it as a team to get a feel for the work need to be done
+- Will meet again Saturday to assign stories to people and begin coding the project
