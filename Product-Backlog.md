@@ -128,7 +128,7 @@
 | Story ID | US 04.03.01 |
 | Summary | Owner gets notification |
 | Description | As an owner I would like to get notifications when a book of mine is requested (or a borrowed book is ready for return) |
-| Story Points | 13 |
+| Story Points | 8 |
 | Risk | High |
 
 | Field | Description |
