@@ -33,3 +33,9 @@
 - Edited the Product Backlog to ensure that the story points made sense
 - Discussed Product Backlog and went over it as a team to get a feel for the work need to be done
 - Will meet again Saturday to assign stories to people and begin coding the project
+
+# Thursday, October 25
+## Planning meeting for task division
+- We analyzed the UML and UI mockups
+- We came up with a series of US to divide for our sprint
+- Tasks have been formally divided
