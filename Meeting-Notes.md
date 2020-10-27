@@ -39,3 +39,10 @@
 - We analyzed the UML and UI mockups
 - We came up with a series of US to divide for our sprint
 - Tasks have been formally divided
+
+# Tuesday, October 27
+## Planning meeting for task division
+- People chose their user stories
+- Archit created base code, Michael added book class
+- Jackie started coding, others will begin coding in the next day or 2
+- Ready to begin the first sprint
