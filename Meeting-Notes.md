@@ -3,7 +3,7 @@
 | Person | What they did | Left to do |  
 | --- | --- | --- |
 | Michael/ Haren | Halfway done user stories | Finish user stories |
-| Jackie/ Tony| Mockups/ Storyboard sequence - uploaded to github | |
+| Jacky/ Tony| Mockups/ Storyboard sequence - uploaded to github | |
 | Ali/ Archit | | Draw UML diagrams |
 
 ##  Meeting Notes:
@@ -16,7 +16,7 @@
 | Person | What they did | Left to do |  
 | --- | --- | --- |
 | Michael/ Haren |  |  |
-| Jackie/ Tony|  | |
+| Jacky/ Tony|  | |
 | Ali/ Archit | Created skeleton classes for activities, most important anticipated classes and relations| Need to analyze to complete detailed methods |
 
 ##  Meeting Notes:
@@ -44,7 +44,7 @@
 ## Planning meeting for task division
 - People chose their user stories
 - Archit created base code, Michael added book class
-- Jackie started coding, others will begin coding in the next day or 2
+- Jacky started coding, others will begin coding in the next day or 2
 - Ready to begin the first sprint
 
 # Thursday, October 29
@@ -70,7 +70,7 @@
 ## Haren
 - Working on scanner
 
-## Jackie
+## Jacky
 - Added Book fragment - works with camera/ gallery, connected to firestore
 - UI tests for book fragment, start on image click/ edit, needs username
 
