@@ -46,3 +46,13 @@
 - Archit created base code, Michael added book class
 - Jackie started coding, others will begin coding in the next day or 2
 - Ready to begin the first sprint
+
+# Thursday, October 29
+## Meeting with Ali
+- Meetings will begin at 5:00 going forward
+- Remember to add UI tests
+- Showed Ali a quick demo of our app
+- Optimistic we will get ~50% of our user stories completed by next week
+# Questions
+- Scanning a book will bring up its information (get the ISBN which is manually entered before)
+- Searching for books can search through the entire database
