@@ -56,3 +56,29 @@
 ## Questions:
 - Scanning a book will bring up its information (get the ISBN which is manually entered before)
 - Searching for books can search through the entire database
+## Team Meeting
+- cleared up questions
+
+## Ali 
+- made navigation interface, simple home page, recycler view
+- contribute to firebase handler
+
+## Archit
+- expandable
+- connect firebase to Book class, other user stories
+
+## Haren
+- Working on scanner
+
+## Jackie
+- Added Book fragment - works with camera/ gallery, connected to firestore
+- UI tests for book fragment, start on image click/ edit, needs username
+
+## Tony
+- Created user class, owners/ borrowers, edited registration layout
+- Notifications
+
+## Michael
+- User stories
+
+
