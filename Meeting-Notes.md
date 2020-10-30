@@ -53,6 +53,6 @@
 - Remember to add UI tests
 - Showed Ali a quick demo of our app
 - Optimistic we will get ~50% of our user stories completed by next week
-##Questions:
+## Questions:
 - Scanning a book will bring up its information (get the ISBN which is manually entered before)
 - Searching for books can search through the entire database
