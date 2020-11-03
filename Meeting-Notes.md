@@ -81,4 +81,28 @@
 ## Michael
 - User stories
 
+# Thursday, October 29
+
+## Ali 
+- Going to connect firebase
+
+## Archit
+- 
+
+## Haren
+- Working on scanner
+
+## Jacky
+- Finishing writing UI test for addBook fragment
+
+## Tony
+- Profile creation
+- Figuring out Notifications
+- Editing Books
+
+## Michael
+- Added availability
+- Started search bar
+- Going to connect firebase
+
 
