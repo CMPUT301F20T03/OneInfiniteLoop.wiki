@@ -106,6 +106,49 @@ Since it is all interconnected. Database connections to update and delete.
 - Started search bar
 - Going to connect firebase
 
+# Tuesday November 1
+
+## Ali 
+- Going to implement search and filters for sorting
+
+## Archit
+- going to implement requests
+
+## Haren
+- Working on scanner and fixing bugs related to it.
+
+## Jacky
+- Writing UI test for addBook fragment and starting more user stories.
+
+## Tony
+- Finishing up profile creation
+
+## Michael
+- Connecting to firebase firebase
+- Fixing issues
+
+# Thursday November 5
+
+## Ali 
+- Finished us03.01.01/us03.02.01
+
+
+## Archit
+- Implemented 04.01.01, 04.02.01, 04.04.01, 05.01.01, 05.03.01
+
+## Haren
+- Finished us01.02.01 but having bugs and some git issues. Creating new branch and putting everything there. Fixing 4 user stories. Waiting on fixing issues with Firebase.
+Implementing 06.01.01/06.02.01/07.01.01/07.02.01
+
+## Jacky
+- Finished us08.03.01, us02.01.01, us08.03.01, us01.01.01, 08.01.01
+
+## Tony
+- Finished us02.01.01, 02.02.01
+
+## Michael
+- Fixing bugs with us03.02.01/02.03.01
+
 # Friday, November 6
 UML preparation and division
 
