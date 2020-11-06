@@ -87,7 +87,8 @@
 - Going to connect firebase
 
 ## Archit
-- 
+- Worked on user stories regarding requests and accepting and displaying borrowed items
+Since it is all interconnected. Database connections to update and delete.
 
 ## Haren
 - Working on scanner
