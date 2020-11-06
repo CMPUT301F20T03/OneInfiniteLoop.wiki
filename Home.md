@@ -13,3 +13,9 @@ Welcome to the OneInfiniteLoop wiki!
 * [Product Backlog](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object Oriented Analysis](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Object-Oriented-Analysis)
+
+## Project Part 3 Deliverables
+* [Task Management](https://github.com/CMPUT301F20T03/OneInfiniteLoop/projects/1)
+* [UML Classes](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Object-Oriented-Analysis)
+* [Scrum Meeting Notes](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Meeting-Notes)
+* [Android Project](https://github.com/CMPUT301F20T03/OneInfiniteLoop/tree/master/Booksies)
