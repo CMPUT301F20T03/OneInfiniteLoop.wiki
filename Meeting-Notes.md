@@ -106,4 +106,47 @@ Since it is all interconnected. Database connections to update and delete.
 - Started search bar
 - Going to connect firebase
 
+# Friday, November 6
+UML preparation and division
+
+Note: If you update(Add a new class or refactor an existing one) your classes, update the UML as well. 
+On draw.io you need to modify the diagram on “Integrate” tab.
+
+Sazimi:
+NavigationActivity
+HomeFragment
+FirestoreHandler → javadoc done, uml in progress
+SearchActivity
+Books → javadoc done, uml in progress
+
+Jzhuang:
+AddBookFragment
+ViewPhotoActivity
+RegisterActivity
+MainActivity
+
+Siby:
+MyAdapter
+MyAdapter_Expand
+MyAppGlideModule
+RequestListAdapter
+SearchAdapter
+FirestoreHandler
+
+
+Venketsu:
+Class ScanFragment extends Fragment
+Class ScanActivity extends AppCompactActivity
+
+Xli:
+User
+UserProfileFragment
+EditProfileActivity
+
+mbelgie
+Refactoring:
+
+
+
+
 
