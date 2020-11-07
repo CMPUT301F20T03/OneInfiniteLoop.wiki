@@ -189,6 +189,13 @@ EditProfileActivity
 mbelgie
 Refactoring:
 
+# Saturday, November 7
+
+##  Reflection Meeting Notes:
+- Discussed issues faced with project part 3
+- Scheduled Planning meeting for part 4
+- Analyzed team performance and everyone provided feedback
+
 
 
 
