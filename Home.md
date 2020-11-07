@@ -19,3 +19,4 @@ Welcome to the OneInfiniteLoop wiki!
 * [UML Classes](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Object-Oriented-Analysis)
 * [Scrum Meeting Notes](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/Meeting-Notes)
 * [Android Project](https://github.com/CMPUT301F20T03/OneInfiniteLoop/tree/master/Booksies)
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
