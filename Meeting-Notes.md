@@ -198,7 +198,7 @@ Refactoring:
 
 # Monday, November 9
 
-## Planning Meeting Notes:
+
 | Person | What they Plan to do |
 | --- | --- |
 | Michael| Complete left over user stories, create test cases| 
@@ -208,7 +208,7 @@ Refactoring:
 |Archit||
 |Tony||
 
-## Meeting Notes:
+## Planning Meeting Notes:
 - Summary of project status was presented
 - Tasks were reviewed
 - No road blocks mentioned
