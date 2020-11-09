@@ -196,6 +196,25 @@ Refactoring:
 - Scheduled Planning meeting for part 4
 - Analyzed team performance and everyone provided feedback
 
+# Monday, November 9
+
+## Planning Meeting Notes:
+| Person | What they Plan to do |
+| --- | --- |
+| Michael| Complete left over user stories, create test cases| 
+| Jacky| Complete left over user stories, create test cases |
+| Ali| Enhance search, create test cases|
+|Haren| Complete  scanner user stories, create test cases|
+|Archit||
+|Tony||
+
+## Meeting Notes:
+- Summary of project status was presented
+- Tasks were reviewed
+- No road blocks mentioned
+
+
+
 
 
 
