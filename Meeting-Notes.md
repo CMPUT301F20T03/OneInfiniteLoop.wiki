@@ -205,11 +205,27 @@ Refactoring:
 | Jacky| Complete left over user stories, create test cases |
 | Ali| Enhance search, create test cases|
 |Haren| Complete  scanner user stories, create test cases|
-|Archit||
+|Archit|Write test cases|
 |Tony||
 
 ## Planning Meeting Notes:
 - Summary of project status was presented
+- Tasks were reviewed
+- No road blocks mentioned
+
+# Tuesday, November 10
+
+
+| Person | What they Plan to do |
+| --- | --- |
+| Michael| Complete left over user stories, create test cases| 
+| Jacky| Complete left over user stories, create test cases |
+| Ali| refactoring and new stories|
+|Haren| Complete  scanner user stories, create test cases|
+|Archit|Completing test cases and refactoring then start new stories|
+|Tony|Picking new stories to do |
+
+## Planning Meeting Notes:
 - Tasks were reviewed
 - No road blocks mentioned
 
