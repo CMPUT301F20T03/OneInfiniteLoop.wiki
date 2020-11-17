@@ -230,7 +230,17 @@ Refactoring:
 - No road blocks mentioned
 
 
+# Tuesday, November 17
 
+
+| Person | What they Plan to do |
+| --- | --- |
+| Michael| Write some unit tests for editing/ deleting books, do the last US, clean up old code | 
+| Jacky| ui test for set map location user story, deleting a photo when editing a book |
+| Ali||
+|Haren| |
+|Archit||
+|Tony| Notifications for requests/accepts |
 
 
 
