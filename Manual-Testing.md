@@ -55,19 +55,12 @@
 | Story ID | US 01.06.01 |
 | Summary | Owner edit books descriptions |
 | Description | As the owner, I would like to edit books I have listed for borrowing |
-| How Testing is Done | ISBN of books available online were scanned and it was verified by showing the user the ISBN obtained |
-| Test Example | ISBN in the link "https://en.wikipedia.org/wiki/International_Standard_Book_Number#/media/File:EAN-13-ISBN-13.svg" was scanned using phone and emulator through webcam and it was shown at different angles |
-| Test Output | ISBN is successfully scanned and sometimes ISBN is not scanned if user takes a blurry photo and user is prompted to take another photo |
-
 
 | Field | Description |
 | --- | --- |
 | Story ID | US 01.07.01 |
 | Summary | Owner removes borrowed books |
 | Description | As the owner I would like to be able to remove my books from being borrowed |
-| Story Points | 1 |
-| Risk | Low |
-
 
 ### **User profile**
 
@@ -76,8 +69,9 @@
 | Story ID | US 02.01.01 |
 | Summary | Create user profile |
 | Description | As an owner / borrower I need to create an account so that I can lend / borrow books |
-| Story Points | 3 |
-| Risk | Low |
+| How Testing is Done | Different accounts were registered and the details were verified by looking at firebase |
+| Test Example | User Archit was created with email ID and phone number is included |
+| Test Output | All the details are shown in Profile Tab and are also shown in Firebase |
 
 | Field | Description |
 | --- | --- |
