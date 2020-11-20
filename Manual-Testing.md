@@ -45,16 +45,20 @@
 | Story ID | US 01.05.01 |
 | Summary | Filter / Sort users books |
 | Description | As a user, I want to be able to filter my books (by borrowed or not), or sort them (by author, title, etc.) |
-| Story Points | 8 |
-| Risk | High |
+| How Testing is Done | Filters are applied using list box near Filter By label and sorted by Title, Author and ISBN using list box near Sort By label |
+| Test Example | Filter By Accepted and Sort By ISBN is selected for user Archit |
+| Test Output | Book is filtered and sorted accordingly |
+
 
 | Field | Description |
 | --- | --- |
 | Story ID | US 01.06.01 |
 | Summary | Owner edit books descriptions |
 | Description | As the owner, I would like to edit books I have listed for borrowing |
-| Story Points | 5 |
-| Risk | Low |
+| How Testing is Done | ISBN of books available online were scanned and it was verified by showing the user the ISBN obtained |
+| Test Example | ISBN in the link "https://en.wikipedia.org/wiki/International_Standard_Book_Number#/media/File:EAN-13-ISBN-13.svg" was scanned using phone and emulator through webcam and it was shown at different angles |
+| Test Output | ISBN is successfully scanned and sometimes ISBN is not scanned if user takes a blurry photo and user is prompted to take another photo |
+
 
 | Field | Description |
 | --- | --- |
