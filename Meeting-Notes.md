@@ -242,6 +242,17 @@ Refactoring:
 |Archit||
 |Tony| Notifications for requests/accepts |
 
+# Saturday, November 21
+
+
+| Person | What they Plan to do |
+| --- | --- |
+| Michael| Write some unit tests for editing/ deleting books, do the last US, clean up old code, update visuals | 
+| Jacky| create tests/ upload manual testing |
+| Ali| looked into CI (likely Github automation), will continue refactoring work|
+|Haren| |
+|Archit||
+|Tony| Notifications for requests/accepts |
 
 
 
