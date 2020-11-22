@@ -250,8 +250,8 @@ Refactoring:
 | Michael| Write some unit tests for editing/ deleting books, do the last US, clean up old code, update visuals | 
 | Jacky| create tests/ upload manual testing |
 | Ali| looked into CI (likely Github automation), will continue refactoring work|
-|Haren| |
-|Archit||
+|Haren| working on test cases and will try adding camera button for scanning isbn while adding book |
+|Archit| working on jacky's map integration |
 |Tony| Notifications for requests/accepts |
 
 
