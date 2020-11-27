@@ -3,4 +3,4 @@
 
 ### Credits
 * **License:** [Personal Use](https://www.cleanpng.com/png-computer-icons-apple-books-portable-network-graphi-7006206/download-png.html#Personal)
-* **URL:** (https://www.cleanpng.com/png-computer-icons-apple-books-portable-network-graphi-7006206/download-png.html)
+* **URL:** https://www.cleanpng.com/png-computer-icons-apple-books-portable-network-graphi-7006206/download-png.html
