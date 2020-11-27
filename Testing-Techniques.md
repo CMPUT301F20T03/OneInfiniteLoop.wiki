@@ -11,5 +11,5 @@ scanner and location services. Manual testing has been done in a formal manner t
 ## Coverage Testing
 Essentially performing manual and automated tests to cover every line of code in the project.
 
-## Comment CI
+## Comment on CI
 CI ensure continuous validation and regression testing. Our CI ensures the project build, unit and instrumentation tests are passing through each step of the development pipeline.
