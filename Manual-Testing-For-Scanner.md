@@ -1,5 +1,5 @@
 ## Black Box Testing
-We are using black box testing to verify and validate our scanner. The method of black box testing we are using is smoke testing and error guessing. Here you will find our official test case table.
+We are using black box testing to verify and validate our scanner. The methods of black box testing we are using are **smoke testing** and **error guessing**. Here you will find our official test case table.
 
 ### **Test Case Table**
 
