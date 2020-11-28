@@ -1,7 +1,7 @@
 ## Black Box Testing
 We are using black box testing to verify and validate our scanner. The method of black box testing we are using is smoke testing and error guessing. Here you will find our official test case table.
 
-### **Books**
+### **Test Case Table**
 
 | TID | Input Parameter(s) | Description| Expected Result | Actual Result
 | --- | --- | --- | --- | --- | 
