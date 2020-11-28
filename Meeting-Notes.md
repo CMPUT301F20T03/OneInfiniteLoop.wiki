@@ -254,5 +254,17 @@ Refactoring:
 |Archit| working on jacky's map integration |
 |Tony| Notifications for requests/accepts |
 
+# Saturday, November 28
+
+
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | Finished coding |  |
+| Jacky | Finished maps, blackbox testing for maps |  |
+| Ali | Implemented CI, refactored code, created ticket system |  |
+| Haren |  |  |
+| Archit | Wrote test cases, refactoring |  |
+| Tony |  |  |
+
 
 
