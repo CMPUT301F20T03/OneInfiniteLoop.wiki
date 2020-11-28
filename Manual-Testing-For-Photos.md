@@ -7,8 +7,8 @@ We are using black box testing to verify and validate our maps. The methods of b
 | --- | --- | --- | --- | --- | 
 | 1 | Adding book with camera photo | Testing US 01.01.01 / US 08.01.01 | Book is added with photo from camera | Book is added with photo from camera |
 | 2 | Adding book with gallery photo| Testing US 01.01.01 / US 08.01.01 | Book is added with photo from gallery | Book is added with photo from gallery |
-| 3 | Adding book and viewing and Deleting Personal photo added with camera | Testing US 01.01.01 / US 01.06.01 / 08.02.01/ US 08.03.01 | Photo is deleted from book and default book image is shown | Photo is deleted from book and default book image is shown |
-| 4 | Adding book and viewing and Deleting Personal photo added from gallery | Testing US 01.01.01 / US 08.02.01/ US 08.03.01 | Photo is deleted from book and default book image is shown | Photo is deleted from book and default book image is shown |
+| 3 | Adding book and viewing and Deleting Personal photo added with camera | Testing US 01.01.01 / US 01.06.01 / 08.02.01/ US 08.03.01 | Book is added with default photo | Book is added with default photo |
+| 4 | Adding book and viewing and Deleting Personal photo added from gallery | Testing US 01.01.01 / US 08.02.01/ US 08.03.01 | book is added with default photo | book is added with default photo |
 | 5 | Editing and update default book image with camera | Testing US 01.06.01 / US 08.01.01 | Book has a new image added from camera | Book has a new image from camera |
 | 6 | Editing and update default book image with gallery | Testing US 01.06.01 / US 08.01.01 | Book has a new image added from gallery | Book has a new image from gallery |
 | 7 | Editing and update book that has an image already with camera | Testing US 01.06.01 / US 08.01.01 / US 08.02.01 / US 08.03.01 | Book has a new image added from camera | Book has a new image from camera |
