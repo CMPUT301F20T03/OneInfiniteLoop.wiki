@@ -42,13 +42,18 @@
 
 # Tuesday, October 27
 ## Planning meeting for task division
-- People chose their user stories
-- Archit created base code, Michael added book class
-- Jacky started coding, others will begin coding in the next day or 2
-- Ready to begin the first sprint
+
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | chose user stories, added book class | code |
+| Jacky | chose user stories, started coding | code |
+| Ali | chose user stories | code |
+| Haren | chose user stories | code |
+| Archit | chose user stories, created base code | code |
+| Tony | chose user stories | code |
 
 # Thursday, October 29
-## Meeting with Ali
+## Meeting with Abdul
 - Meetings will begin at 5:00 going forward
 - Remember to add UI tests
 - Showed Ali a quick demo of our app
@@ -83,71 +88,38 @@
 
 # Thursday, October 29
 
-## Ali 
-- Going to connect firebase
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | Added availability, started search bar | Firebase |
+| Jacky | Finishing writing UI test for addBook fragment |  |
+| Ali |  | Going to connect firebase |
+| Haren |  | Working on scanner |
+| Archit | Worked on user stories regarding requests and accepting and displaying borrowed items Since it is all interconnected. Database connections to update and delete. |  |
+| Tony | Profile creation | Figuring out Notifications, Editing books |
 
-## Archit
-- Worked on user stories regarding requests and accepting and displaying borrowed items
-Since it is all interconnected. Database connections to update and delete.
-
-## Haren
-- Working on scanner
-
-## Jacky
-- Finishing writing UI test for addBook fragment
-
-## Tony
-- Profile creation
-- Figuring out Notifications
-- Editing Books
-
-## Michael
-- Added availability
-- Started search bar
-- Going to connect firebase
 
 # Tuesday November 1
 
-## Ali 
-- Going to implement search and filters for sorting
-
-## Archit
-- going to implement requests
-
-## Haren
-- Working on scanner and fixing bugs related to it.
-
-## Jacky
-- Writing UI test for addBook fragment and starting more user stories.
-
-## Tony
-- Finishing up profile creation
-
-## Michael
-- Connecting to firebase firebase
-- Fixing issues
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael |  | Connecting to firebase |
+| Jacky |  | Writing UI test for addBook fragment and starting more user stories |
+| Ali |  | Going to implement search and filters for sorting |
+| Haren |  | Working on scanner and fixing bugs related to it. |
+| Archit |  | Going to implement requests |
+| Tony |  | Finishing up profile creation |
 
 # Thursday November 5
 
-## Ali 
-- Finished us03.01.01/us03.02.01
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | Fixing bugs with us03.02.01/02.03.01 |  |
+| Jacky | Finished us08.03.01, us02.01.01, us08.03.01, us01.01.01, 08.01.01 |  |
+| Ali | Finished us03.01.01/us03.02.01 |  |
+| Haren | Finished us01.02.01, Waiting on fixing issues with Firebase | 06.01.01/06.02.01/07.01.01/07.02.01 |
+| Archit | Implemented 04.01.01, 04.02.01, 04.04.01, 05.01.01, 05.03.01 |  |
+| Tony | Finished us02.01.01, 02.02.01 |  |
 
-
-## Archit
-- Implemented 04.01.01, 04.02.01, 04.04.01, 05.01.01, 05.03.01
-
-## Haren
-- Finished us01.02.01 but having bugs and some git issues. Creating new branch and putting everything there. Fixing 4 user stories. Waiting on fixing issues with Firebase.
-Implementing 06.01.01/06.02.01/07.01.01/07.02.01
-
-## Jacky
-- Finished us08.03.01, us02.01.01, us08.03.01, us01.01.01, 08.01.01
-
-## Tony
-- Finished us02.01.01, 02.02.01
-
-## Michael
-- Fixing bugs with us03.02.01/02.03.01
 
 # Friday, November 6
 UML preparation and division
@@ -155,39 +127,15 @@ UML preparation and division
 Note: If you update(Add a new class or refactor an existing one) your classes, update the UML as well. 
 On draw.io you need to modify the diagram on “Integrate” tab.
 
-Sazimi:
-NavigationActivity
-HomeFragment
-FirestoreHandler → javadoc done, uml in progress
-SearchActivity
-Books → javadoc done, uml in progress
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | Refactoring |  |
+| Jacky | AddBookFragment, ViewPhotoActivity, RegisterActivity, MainActivity |  |
+| Ali | NavigationActivity, HomeFragment, FirestoreHandler → javadoc done, uml in progress, SearchActivity, Books → javadoc done, uml in progress |  |
+| Haren | ScanFragment, AcanActivity |  |
+| Archit | MyAdapter, MyAdapter_Expand, MyAppGlideModule, RequestListAdapter, SearchAdapter, FirestoreHandler |  |
+| Tony | User, UserProfileFragment, EditProfileActivity |  |
 
-Jzhuang:
-AddBookFragment
-ViewPhotoActivity
-RegisterActivity
-MainActivity
-
-Siby:
-MyAdapter
-MyAdapter_Expand
-MyAppGlideModule
-RequestListAdapter
-SearchAdapter
-FirestoreHandler
-
-
-Venketsu:
-Class ScanFragment extends Fragment
-Class ScanActivity extends AppCompactActivity
-
-Xli:
-User
-UserProfileFragment
-EditProfileActivity
-
-mbelgie
-Refactoring:
 
 # Saturday, November 7
 
@@ -201,12 +149,12 @@ Refactoring:
 
 | Person | What they Plan to do |
 | --- | --- |
-| Michael| Complete left over user stories, create test cases| 
-| Jacky| Complete left over user stories, create test cases |
-| Ali| Enhance search, create test cases|
-|Haren| Complete  scanner user stories, create test cases|
-|Archit|Write test cases|
-|Tony||
+| Michael | Complete left over user stories, create test cases| 
+| Jacky | Complete left over user stories, create test cases |
+| Ali | Enhance search, create test cases|
+| Haren | Complete  scanner user stories, create test cases|
+| Archit |Write test cases|
+| Tony ||
 
 ## Planning Meeting Notes:
 - Summary of project status was presented
@@ -266,5 +214,12 @@ Refactoring:
 | Archit | Wrote test cases, refactoring |  |
 | Tony |  |  |
 
-
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael |  |  |
+| Jacky |  |  |
+| Ali |  |  |
+| Haren |  |  |
+| Archit |  |  |
+| Tony |  |  |
 
