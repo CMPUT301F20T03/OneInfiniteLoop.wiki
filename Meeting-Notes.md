@@ -64,23 +64,28 @@
 ## Team Meeting
 - cleared up questions
 
+| Person | What they did | What to do |
+| --- | --- | --- |
+| Michael | Edit Book, Delete Book, layout |  |
+| Jacky | Added Book fragment - works with camera/ gallery, connected to firestore | UI tests for book fragment, start on image click/ edit, needs username |
+| Ali | made navigation interface, simple home page, recycler view | contribute to firebase handler |
+| Haren | Working on scanner |  |
+| Archit | expandable | connect firebase to Book class, other user stories |
+| Tony | Created user class, owners/ borrowers, edited registration layout | Notifications |
 ## Ali 
-- made navigation interface, simple home page, recycler view
-- contribute to firebase handler
-
+- - 
 ## Archit
-- expandable
-- connect firebase to Book class, other user stories
+- 
+- 
 
 ## Haren
-- Working on scanner
+- 
 
 ## Jacky
-- Added Book fragment - works with camera/ gallery, connected to firestore
-- UI tests for book fragment, start on image click/ edit, needs username
+- - 
 
 ## Tony
-- Created user class, owners/ borrowers, edited registration layout
+- 
 - Notifications
 
 ## Michael
@@ -214,12 +219,5 @@ On draw.io you need to modify the diagram on “Integrate” tab.
 | Archit | Wrote test cases, refactoring |  |
 | Tony |  |  |
 
-| Person | What they did | What to do |
-| --- | --- | --- |
-| Michael |  |  |
-| Jacky |  |  |
-| Ali |  |  |
-| Haren |  |  |
-| Archit |  |  |
-| Tony |  |  |
+
 
