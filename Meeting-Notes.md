@@ -72,24 +72,7 @@
 | Haren | Working on scanner |  |
 | Archit | expandable | connect firebase to Book class, other user stories |
 | Tony | Created user class, owners/ borrowers, edited registration layout | Notifications |
-## Ali 
-- - 
-## Archit
-- 
-- 
 
-## Haren
-- 
-
-## Jacky
-- - 
-
-## Tony
-- 
-- Notifications
-
-## Michael
-- User stories
 
 # Thursday, October 29
 
