@@ -74,7 +74,7 @@
 | Tony | Created user class, owners/ borrowers, edited registration layout | Notifications |
 
 
-# Thursday, October 29
+# Saturday, October 31
 
 | Person | What they did | What to do |
 | --- | --- | --- |
@@ -86,7 +86,7 @@
 | Tony | Profile creation | Figuring out Notifications, Editing books |
 
 
-# Tuesday November 1
+# Tuesday November 3
 
 | Person | What they did | What to do |
 | --- | --- | --- |
