@@ -29,3 +29,4 @@ Welcome to the OneInfiniteLoop wiki!
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Github Actions CI](https://github.com/CMPUT301F20T03/OneInfiniteLoop/actions)
 * [Demo Video](https://youtu.be/cBkVoqM6qC8)
+* [JavaDoc](https://github.com/CMPUT301F20T03/OneInfiniteLoop/blob/master/JavaDoc/index.html)
