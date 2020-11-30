@@ -28,3 +28,4 @@ Welcome to the OneInfiniteLoop wiki!
 * [Android Project](https://github.com/CMPUT301F20T03/OneInfiniteLoop/tree/master/Booksies)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F20T03/OneInfiniteLoop/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Github Actions CI](https://github.com/CMPUT301F20T03/OneInfiniteLoop/actions)
+* [Demo Video](https://youtu.be/cBkVoqM6qC8)
