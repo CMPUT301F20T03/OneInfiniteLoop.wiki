@@ -11,3 +11,5 @@ We are using black box testing to verify and validate our scanner. The methods o
 | 4 | ISBN photo of valid book and borrower borrows accepted book from owner after owner has verified | Testing US 06.02.01 | Borrower is notified of success in borrowing book | Borrower is notified of success in borrowing book ||
 | 5 | ISBN photo of valid book and borrower returns borrowed book to owner | Testing US 07.01.01 | Borrower is notified of success in borrowing book | Borrower is notified of success in a accepting return of book ||
 | 6 | ISBN photo of valid book and owner accepts return of book from borrower after borrower has verified | Testing US 07.02.01 | Owner is notified of success in accepting return of book | Owner is notified of success in accepting return of book ||
+| 7 | Invalid barcode photo of valid book | Testing Invalid Case | Barcode is retrieved successfully, no action is done | Barcode is retrieved successfully, no action is done ||
+| 8 | Can't Detect Barcode | Testing Invalid case | Camera stays on and continues to look for barcode | Camera stays on and continues to look for barcode ||
