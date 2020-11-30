@@ -1,17 +1,34 @@
 Ali
+
 Archit
+
 Harshit
+
 Jacky
+
 Michael
+
 Tony
 
 ******General look around of the app**********
 Welcome
+
 Hello welcome to the demo video of booksies. → Ali My name is ...
+
 Intro → Ali
-Booksies is an android application that provides an integrated platform for borrowing and lending books. Users can use features such as a cloud database to enlist their books for borrowing and at the same time search for books to borrow from. The app comes with a built in camera scanner that simplifies the borrowing, lending and adding process through scanning the ISBN barcode. [Have github project page open]
+
+Booksies is an android application that provides an integrated platform for borrowing and lending books. Users can use 
+
+features such as a cloud database to enlist their books for borrowing and at the same time search for books to borrow from.
+
+ The app comes with a built in camera scanner that simplifies the borrowing, lending and adding process through scanning 
+
+the ISBN barcode. [Have github project page open]
+
 Install app → Ali
+
 There are two ways to install the app:
+
 First you can clone the project repository, open the project and install the app from android studio. [show project in android studio and show the run button, but do not install the app]
 Second method which is also displayed here is to go to the project repository on github, go to the actions tab and select the build workflow. Select the first result for the master branch. In the result you will find the application apk file delivered as an artifact. You can download and use this apk directly. [do these steps and use the apk to install the app]
 Allow all permissions → Ali 
