@@ -22,9 +22,3 @@ Part 4
 | 7.1.1 | Borrower views attached photos | 8 | Medium |  |
 | 8.1.1 | Owner chooses location for handoff | 13 | High |  |
 
-Part 5
-
-| User Story ID | Summary | Story Points | Risk | Progress | 
-| --- | --- | --- | --- | --- |
-
-
